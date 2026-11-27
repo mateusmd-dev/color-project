@@ -29,3 +29,6 @@ MANIFEST
 # Environments
 env/
 venv/
+
+# Models
+*.gguf
